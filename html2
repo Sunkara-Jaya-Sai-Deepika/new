@@ -1,0 +1,11 @@
+<h3>Shopping List</h3>
+<ul>
+  <li>Milk</li>
+  <li>Bread</li>
+</ul>
+
+<h3>Steps to Bake a Cake</h3>
+<ol>
+  <li>Preheat oven.</li>
+  <li>Mix ingredients.</li>
+</ol>
