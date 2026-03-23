@@ -1,7 +1,0 @@
-# The simplest program possible
-print("Hello, World!")
-
-# Getting a user's name and saying hi
-name = input("What is your name? ")
-print(f"Hi, {name}!")
-
